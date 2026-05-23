@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${latoSans.variable} ${k2dMono.variable} h-full antialiased`}
+      className={`${latoSans.variable} ${k2dMono.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
